@@ -42,12 +42,39 @@ document.addEventListener('DOMContentLoaded', () => {
 
     initTabs('data-vendor-map-target', 'data-vendor-map-panel');
     initTabs('data-controls-target', 'data-controls-panel');
+    initTabs('data-fit-target', 'data-fit-panel');
+    initTabs('data-workflow-target', 'data-workflow-panel');
+    initTabs('data-tool-target', 'data-tool-panel');
 
-    // Experience roles
+    // Line that points from the selected strength card to its details
+    const fitRow = document.querySelector('.fit-card-row');
+    const fitConnector = document.querySelector('.fit-connector');
+    if (fitRow && fitConnector) {
+        const place = () => {
+            const active = fitRow.querySelector('.fit-trigger.active');
+            if (!active) return;
+            const card = active.getBoundingClientRect();
+            fitConnector.style.setProperty('--connector-left', `${card.left - fitRow.getBoundingClientRect().left + card.width / 2}px`);
+        };
+        fitRow.addEventListener('click', place);
+        window.addEventListener('resize', place);
+        window.addEventListener('load', place);
+        place();
+    }
+
+    // Experience roles and vendor system screenshots
     document.querySelectorAll('[data-carousel-root]').forEach((root) => {
         const slides = Array.from(root.querySelectorAll('[data-carousel-slide]'));
         const dots = Array.from(root.querySelectorAll('[data-carousel-dot]'));
+        const layout = root.closest('[data-media-layout-root]');
+        let current = 0;
         const show = (index) => {
+            current = (index + slides.length) % slides.length;
+            index = current;
+            if (layout) {
+                layout.classList.remove('media-wide', 'media-tall', 'media-split');
+                layout.classList.add(`media-${layout.dataset.layoutLock || slides[index].dataset.mediaLayout || 'wide'}`);
+            }
             slides.forEach((slide, i) => slide.classList.toggle('active', i === index));
             dots.forEach((dot, i) => {
                 dot.classList.toggle('active', i === index);
@@ -55,11 +82,13 @@ document.addEventListener('DOMContentLoaded', () => {
             });
         };
         dots.forEach((dot, index) => dot.addEventListener('click', () => show(index)));
+        root.querySelector('[data-carousel-prev]')?.addEventListener('click', () => show(current - 1));
+        root.querySelector('[data-carousel-next]')?.addEventListener('click', () => show(current + 1));
         show(Math.max(0, slides.findIndex((slide) => slide.classList.contains('active'))));
     });
 
     // Larger view for screenshots and photos
-    const images = document.querySelectorAll('.case-body img, img.zoomable');
+    const images = document.querySelectorAll('.case-body img, .workflow-panel img, img.zoomable');
     if (!images.length) return;
 
     const box = document.createElement('dialog');
