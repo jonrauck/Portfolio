@@ -2226,9 +2226,47 @@
         .pm-figure { margin-top: 1.5rem; min-width: 0; }
         .pm-scroll { overflow-x: auto; background: #fff; border: 1px solid #d9e3f1; border-radius: .75rem; }
         .pm-scroll img { display: block; width: 100%; min-width: 46rem; max-width: none; height: auto; }
-        .pm-figure figcaption a { font-weight: 700; color: var(--accent-warm-dark); }
         .pm-figure figcaption { margin-top: .6rem; font-size: .8125rem; color: #64748b; }
         .pm-note { margin-top: 1.25rem; font-size: .8125rem; color: #64748b; }
+
+        /* Main page: click-through project view */
+        .drill { margin-top: 2rem; background: #fff; border: 1px solid #cbd5e1; border-radius: .875rem; overflow: hidden; box-shadow: 0 18px 40px rgba(15, 23, 42, .08); }
+        .drill-bar { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: .5rem .75rem .5rem 1rem; background: #0f172a; }
+        .drill-path { display: flex; align-items: center; gap: .15rem; min-width: 0; }
+        .drill-path i { font-size: .625rem; color: #64748b; }
+        .drill-path button, .drill-enlarge { padding: .5rem .6rem; border-radius: .4rem; font-size: .8125rem; font-weight: 600; color: #cbd5e1; white-space: nowrap; transition: color .15s ease, background .15s ease; }
+        .drill-path button:hover, .drill-enlarge:hover { color: #fff; background: rgba(255, 255, 255, .1); }
+        .drill-path button[aria-current] { color: #fff; box-shadow: inset 0 -2px 0 var(--accent-warm); border-radius: .4rem .4rem 0 0; }
+        .drill-enlarge { display: inline-flex; align-items: center; gap: .45rem; }
+        .drill-enlarge span { display: none; }
+        .drill-stage { overflow-x: auto; }
+        .drill-view { min-width: 46rem; }
+        .drill-ready .drill-view { display: none; }
+        .drill-ready .drill-view.active { display: block; animation: drill-in .25s ease-out; }
+        .drill-open { position: relative; display: block; width: 100%; cursor: pointer; }
+        .drill-open img { display: block; width: 100%; height: auto; }
+        .drill-open:focus-visible { outline-offset: -4px; }
+        .drill-row { position: absolute; left: .4%; right: .4%; top: 31.5%; height: 9.5%; border: 2px solid var(--accent-warm); border-radius: .3rem; background: rgba(199, 113, 73, .07); transition: background .15s ease; }
+        .drill-open:hover .drill-row { background: rgba(199, 113, 73, .18); }
+        .drill-facts { display: flex; gap: 3rem; padding: 1.75rem 1.25rem; border-top: 1px solid #e2e8f0; }
+        .drill-facts div { display: flex; flex-direction: column-reverse; }
+        .drill-facts dt { font-size: .8125rem; color: #64748b; }
+        .drill-facts dd { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.75rem; font-weight: 700; line-height: 1.2; color: #0f172a; }
+        .drill-foot { border-top: 1px solid #e2e8f0; background: #f8fafc; }
+        .drill-foot > div { display: grid; gap: .9rem; padding: 1rem; }
+        .drill-ready .drill-foot > div:not(.active) { display: none; }
+        .drill-foot p { font-size: .875rem; line-height: 1.5; color: #475569; }
+        .drill-foot strong { display: block; font-size: .9375rem; color: #0f172a; }
+        .drill-next { justify-self: start; padding: .7rem 1.1rem; border-radius: .5rem; background: #0f172a; color: #fff; font-size: .875rem; font-weight: 700; white-space: nowrap; transition: background .15s ease; }
+        .drill-next:hover { background: #26324a; }
+        @keyframes drill-in { from { opacity: 0; transform: scale(.975); } }
+        @media (prefers-reduced-motion: reduce) { .drill-ready .drill-view.active { animation: none; } }
+        @media (min-width: 768px) {
+            .drill-view { min-width: 0; }
+            .drill-ready .drill-stage { aspect-ratio: 1568 / 661; overflow: hidden; }
+            .drill-enlarge span { display: inline; }
+            .drill-foot > div { grid-template-columns: 1fr auto; align-items: center; padding: 1rem 1.25rem; }
+        }
 
         /* Case study pages */
         .case-back { display: inline-block; margin-bottom: 1.5rem; font-size: .875rem; font-weight: 600; color: #2563eb; }

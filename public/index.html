@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="/style.css?v=398535b5">
+    <link rel="stylesheet" href="/style.css?v=db2a97eb">
     <link rel="stylesheet" href="/tailwind.css?v=621a2364">
 </head>
 <body class="font-sans">
@@ -238,24 +238,57 @@
         <p class="text-[12px] font-bold uppercase tracking-[.18em] mb-3" style="color: var(--accent-warm-dark);">Project Management</p>
         <h2 class="font-display text-3xl md:text-4xl font-800 text-gray-900 tracking-tight section-heading-accent">Construction Project Examples</h2>
         <p class="pm-intro">Projects I've worked on, organized in Smartsheet with AI help. The bathroom renovation is a HomeMasons job.</p>
-        <figure class="pm-figure">
-            <div class="pm-scroll">
-                <img src="/images/smartsheet/project-overview.webp" alt="Smartsheet project overview listing seven projects with status, health, percent complete, current phase, dates and days late" class="zoomable" width="1431" height="358" loading="lazy">
+        <div class="drill" data-drill>
+            <div class="drill-bar">
+                <nav class="drill-path" aria-label="Project views">
+                    <button type="button" data-drill-to="0" aria-current="step">Dashboard</button>
+                    <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                    <button type="button" data-drill-to="1">All Projects</button>
+                    <i class="fas fa-chevron-right" aria-hidden="true"></i>
+                    <button type="button" data-drill-to="2">Bennett</button>
+                </nav>
+                <button type="button" class="drill-enlarge" data-drill-enlarge aria-label="Enlarge this view"><i class="fas fa-expand" aria-hidden="true"></i><span>Enlarge</span></button>
             </div>
-            <figcaption>Project overview: status, health, current phase and days late for each job.</figcaption>
-        </figure>
-        <figure class="pm-figure">
-            <div class="pm-scroll">
-                <img src="/images/smartsheet/bathroom-schedule.webp" alt="Smartsheet schedule for the Bennett bathroom renovation, with an unplanned water damage repair phase added before painting and closeout" class="zoomable" width="1568" height="661" loading="lazy">
+
+            <div class="drill-stage">
+                <div class="drill-view active" data-drill-view>
+                    <button type="button" class="drill-open" data-drill-to="1" aria-label="Open all projects">
+                        <img src="/images/smartsheet/project-dashboard-top.webp" data-full="/images/smartsheet/project-dashboard.webp" data-caption="Portfolio dashboard: all six charts." alt="Smartsheet portfolio dashboard with charts of percent complete and total tasks for each project" width="1540" height="562" loading="lazy">
+                    </button>
+                </div>
+                <div class="drill-view" data-drill-view>
+                    <button type="button" class="drill-open" data-drill-to="2" aria-label="Open the Bennett bathroom renovation">
+                        <img src="/images/smartsheet/project-overview.webp" data-caption="Project overview: status, health, current phase and days late for each job." alt="Smartsheet project overview listing seven projects with status, health, percent complete, current phase, dates and days late" width="1431" height="358" loading="lazy">
+                        <span class="drill-row" aria-hidden="true"></span>
+                    </button>
+                    <dl class="drill-facts">
+                        <div><dt>Projects</dt><dd>7</dd></div>
+                        <div><dt>Active</dt><dd>3</dd></div>
+                        <div><dt>Closed</dt><dd>4</dd></div>
+                    </dl>
+                </div>
+                <div class="drill-view" data-drill-view>
+                    <a class="drill-open" href="/case-studies/bathroom-renovation" aria-label="Read the Bennett case study">
+                        <img src="/images/smartsheet/bathroom-schedule.webp" data-caption="Bennett - Bathroom Renovation: schedule by phase, with the water damage repair added." alt="Smartsheet schedule for the Bennett bathroom renovation, with an unplanned water damage repair phase added before painting and closeout" width="1568" height="661" loading="lazy">
+                    </a>
+                </div>
             </div>
-            <figcaption>Bennett - Bathroom Renovation: schedule by phase, with the water damage repair added. <a href="/case-studies/bathroom-renovation">Read the case study <span aria-hidden="true">&#8594;</span></a></figcaption>
-        </figure>
-        <figure class="pm-figure">
-            <div class="pm-scroll">
-                <img src="/images/smartsheet/project-dashboard-top.webp" data-full="/images/smartsheet/project-dashboard.webp" alt="Smartsheet portfolio dashboard with charts of percent complete and total tasks for each project" class="zoomable" width="1540" height="562" loading="lazy">
+
+            <div class="drill-foot">
+                <div class="active" data-drill-foot>
+                    <p><strong>Portfolio dashboard</strong> Progress and task counts across every job.</p>
+                    <button type="button" class="drill-next" data-drill-to="1">Open all projects <span aria-hidden="true">&#8594;</span></button>
+                </div>
+                <div data-drill-foot>
+                    <p><strong>All projects</strong> Status, health, current phase and days late for each job.</p>
+                    <button type="button" class="drill-next" data-drill-to="2">Open Bennett <span aria-hidden="true">&#8594;</span></button>
+                </div>
+                <div data-drill-foot>
+                    <p><strong>Bennett - Bathroom Renovation</strong> Schedule by phase, with the unplanned water damage repair added.</p>
+                    <a class="drill-next" href="/case-studies/bathroom-renovation">Read the case study <span aria-hidden="true">&#8594;</span></a>
+                </div>
             </div>
-            <figcaption>Portfolio dashboard. Select it to see all six charts.</figcaption>
-        </figure>
+        </div>
         <p class="pm-note">Client names are changed for privacy. Some dates are estimates, and projects marked "sample" use sample schedules.</p>
     </div>
 </section>
@@ -1387,6 +1420,6 @@
     </div>
 </footer>
 
-<script src="/site.js?v=029e4f63" defer></script>
+<script src="/site.js?v=607c8b19" defer></script>
 </body>
 </html>

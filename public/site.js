@@ -87,6 +87,29 @@ document.addEventListener('DOMContentLoaded', () => {
         show(Math.max(0, slides.findIndex((slide) => slide.classList.contains('active'))));
     });
 
+    // Project view: dashboard, then all projects, then one project
+    const drill = document.querySelector('[data-drill]');
+    if (drill) {
+        const views = drill.querySelectorAll('[data-drill-view]');
+        const feet = drill.querySelectorAll('[data-drill-foot]');
+        const path = drill.querySelectorAll('.drill-path button');
+        const go = (level) => {
+            views.forEach((view, i) => view.classList.toggle('active', i === level));
+            feet.forEach((foot, i) => foot.classList.toggle('active', i === level));
+            path.forEach((step, i) => (i === level ? step.setAttribute('aria-current', 'step') : step.removeAttribute('aria-current')));
+            drill.querySelector('.drill-stage').scrollLeft = 0;
+        };
+        drill.classList.add('drill-ready');
+        drill.querySelectorAll('img').forEach((img) => { img.loading = 'eager'; });
+        drill.querySelectorAll('[data-drill-to]').forEach((button) => button.addEventListener('click', () => {
+            const level = Number(button.dataset.drillTo);
+            go(level);
+            // The clicked button may now be hidden, so keep keyboard users in place
+            path[level].focus({ preventScroll: true });
+        }));
+        go(0);
+    }
+
     // Larger view for screenshots and photos
     const images = document.querySelectorAll('.case-body img, .workflow-panel img, img.zoomable');
     if (!images.length) return;
@@ -101,13 +124,16 @@ document.addEventListener('DOMContentLoaded', () => {
     box.querySelector('button').addEventListener('click', () => box.close());
     box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
 
+    const enlarge = (img) => {
+        boxImage.src = img.dataset.full || img.currentSrc || img.src;
+        boxImage.alt = img.alt;
+        boxCaption.textContent = img.dataset.caption || img.closest('figure')?.querySelector('figcaption')?.textContent.trim() || img.alt;
+        box.showModal();
+    };
+    document.querySelector('[data-drill-enlarge]')?.addEventListener('click', () => enlarge(document.querySelector('.drill-view.active img')));
+
     images.forEach((img) => {
-        const open = () => {
-            boxImage.src = img.dataset.full || img.currentSrc || img.src;
-            boxImage.alt = img.alt;
-            boxCaption.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent.trim() || img.alt;
-            box.showModal();
-        };
+        const open = () => enlarge(img);
         img.classList.add('zoomable');
         img.tabIndex = 0;
         img.setAttribute('role', 'button');
