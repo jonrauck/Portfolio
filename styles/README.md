@@ -9,3 +9,5 @@ npm run build
 ```
 
 Hand-written styles are in `public/style.css`.
+
+`npm run build` also adds a version number to the script and style links in every page. Run `node styles/stamp.js` after changing only `public/style.css` or `public/site.js`.
