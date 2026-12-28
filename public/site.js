@@ -74,7 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     images.forEach((img) => {
         const open = () => {
-            boxImage.src = img.currentSrc || img.src;
+            boxImage.src = img.dataset.full || img.currentSrc || img.src;
             boxImage.alt = img.alt;
             boxCaption.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent.trim() || img.alt;
             box.showModal();
