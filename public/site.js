@@ -1,0 +1,94 @@
+document.addEventListener('DOMContentLoaded', () => {
+    // Phone menu
+    const menuButton = document.getElementById('mobile-menu-button');
+    const menu = document.getElementById('mobile-menu');
+    if (menuButton && menu) {
+        const setMenu = (open) => {
+            menu.classList.toggle('hidden', !open);
+            menuButton.setAttribute('aria-expanded', open ? 'true' : 'false');
+        };
+        menuButton.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
+        menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => setMenu(false)));
+        document.addEventListener('click', (e) => {
+            if (!menu.contains(e.target) && !menuButton.contains(e.target)) setMenu(false);
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !menu.classList.contains('hidden')) {
+                setMenu(false);
+                menuButton.focus();
+            }
+        });
+    }
+
+    // Tabs: each button's value matches the value of the panel it shows
+    function initTabs(buttonAttr, panelAttr) {
+        const buttons = Array.from(document.querySelectorAll(`[${buttonAttr}]`));
+        const panels = Array.from(document.querySelectorAll(`[${panelAttr}]`));
+        if (!buttons.length || !panels.length) return;
+
+        const show = (target) => {
+            buttons.forEach((button) => {
+                const active = button.getAttribute(buttonAttr) === target;
+                button.classList.toggle('active', active);
+                button.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+            panels.forEach((panel) => panel.classList.toggle('active', panel.getAttribute(panelAttr) === target));
+        };
+
+        buttons.forEach((button) => button.addEventListener('click', () => show(button.getAttribute(buttonAttr))));
+        const first = buttons.find((button) => button.classList.contains('active')) || buttons[0];
+        show(first.getAttribute(buttonAttr));
+    }
+
+    initTabs('data-vendor-map-target', 'data-vendor-map-panel');
+    initTabs('data-controls-target', 'data-controls-panel');
+
+    // Experience roles
+    document.querySelectorAll('[data-carousel-root]').forEach((root) => {
+        const slides = Array.from(root.querySelectorAll('[data-carousel-slide]'));
+        const dots = Array.from(root.querySelectorAll('[data-carousel-dot]'));
+        const show = (index) => {
+            slides.forEach((slide, i) => slide.classList.toggle('active', i === index));
+            dots.forEach((dot, i) => {
+                dot.classList.toggle('active', i === index);
+                dot.setAttribute('aria-pressed', i === index ? 'true' : 'false');
+            });
+        };
+        dots.forEach((dot, index) => dot.addEventListener('click', () => show(index)));
+        show(Math.max(0, slides.findIndex((slide) => slide.classList.contains('active'))));
+    });
+
+    // Larger view for screenshots and photos
+    const images = document.querySelectorAll('.case-body img, img.zoomable');
+    if (!images.length) return;
+
+    const box = document.createElement('dialog');
+    box.className = 'image-dialog';
+    box.setAttribute('aria-label', 'Larger image');
+    box.innerHTML = '<button type="button" aria-label="Close image">&#x2715;</button><img alt=""><p></p>';
+    document.body.appendChild(box);
+    const boxImage = box.querySelector('img');
+    const boxCaption = box.querySelector('p');
+    box.querySelector('button').addEventListener('click', () => box.close());
+    box.addEventListener('click', (e) => { if (e.target === box) box.close(); });
+
+    images.forEach((img) => {
+        const open = () => {
+            boxImage.src = img.currentSrc || img.src;
+            boxImage.alt = img.alt;
+            boxCaption.textContent = img.closest('figure')?.querySelector('figcaption')?.textContent.trim() || img.alt;
+            box.showModal();
+        };
+        img.classList.add('zoomable');
+        img.tabIndex = 0;
+        img.setAttribute('role', 'button');
+        img.setAttribute('aria-label', `Enlarge image: ${img.alt}`);
+        img.addEventListener('click', open);
+        img.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                open();
+            }
+        });
+    });
+});

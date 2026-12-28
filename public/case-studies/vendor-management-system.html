@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vendor and Contractor Management System | Jonathan Rauckhorst</title>
+    <meta name="description" content="A Microsoft 365 system that keeps contractor records, approvals, reminders and scorecards in one place.">
+    <link rel="canonical" href="https://jrauckhorst.com/case-studies/vendor-management-system">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jonathan Rauckhorst">
+    <meta property="og:title" content="Vendor and Contractor Management System | Jonathan Rauckhorst">
+    <meta property="og:description" content="A Microsoft 365 system that keeps contractor records, approvals, reminders and scorecards in one place.">
+    <meta property="og:url" content="https://jrauckhorst.com/case-studies/vendor-management-system">
+    <meta property="og:image" content="https://jrauckhorst.com/images/link-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jonathan Rauckhorst. I coordinate projects, vendors and operations.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain text site summary">
+    <link rel="alternate" type="text/markdown" href="/portfolio.md" title="Markdown portfolio summary">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" href="/images/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="manifest" href="/images/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/tailwind.css">
+</head>
+<body class="font-sans">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="bg-white/90 backdrop-blur-md sticky top-0 z-40 border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="/" class="font-display text-xl font-800 tracking-tight text-gray-900">Jonathan <span class="text-blue-600">Rauckhorst</span></a>
+        <nav class="hidden md:flex items-center gap-7">
+            <a href="/#projects" class="nav-link">Projects</a>
+            <a href="/#case-studies" class="nav-link">Case Studies</a>
+            <a href="/#experience" class="nav-link">Experience</a>
+            <a href="/#capabilities" class="nav-link">Tools</a>
+            <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="nav-link">Resume</a>
+            <a href="/#contact" class="warm-primary-btn text-white text-sm font-bold py-2 px-5 rounded-lg transition-colors">Contact</a>
+        </nav>
+        <button id="mobile-menu-button" type="button" class="md:hidden text-gray-700 p-1" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white border-t border-gray-100 space-y-1">
+        <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="block py-2.5 text-sm font-semibold text-gray-700">Resume</a>
+        <a href="/#projects" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Projects</a>
+        <a href="/#case-studies" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Case Studies</a>
+        <a href="/#experience" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Experience</a>
+        <a href="/#capabilities" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Tools</a>
+        <a href="/#contact" class="warm-primary-btn block mt-2 text-white font-bold py-2.5 px-5 rounded-lg text-center text-sm">Contact</a>
+    </div>
+</header>
+<main id="main" class="bg-slate-50">
+    <div class="bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 pt-8 pb-10">
+            <a href="/#case-studies" class="case-back"><span aria-hidden="true">&#8592;</span> All case studies</a>
+            <div class="case-page-head">
+            <div class="flex justify-between items-start">
+                <div>
+                    <span class="text-sm font-semibold text-blue-600">VENDOR MANAGEMENT</span>
+                    <h1 class="font-display text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mt-1">Vendor &amp; Contractor Management System</h1>
+                </div>
+            </div>
+            
+            <div class="mt-5 grid md:grid-cols-3 gap-3">
+                <div class="rounded-lg bg-red-50 border border-red-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-red-600 mb-1">Problem</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">15+ contractors managed reactively — credentials, contacts, and performance scattered across inboxes and memory</p>
+                </div>
+                <div class="rounded-lg bg-blue-50 border border-blue-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-blue-600 mb-1">Method</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">Microsoft 365 system — 2 relational CRMs, 3 Power Automate flows, Excel scorecard, 12-section SOW template</p>
+                </div>
+                <div class="rounded-lg bg-green-50 border border-green-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-green-600 mb-1">Result</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">Automated intake, zero manual compliance checks, credential gates that close themselves, documented performance history</p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="case-body max-w-6xl mx-auto px-6">
+        <div class="py-10 md:py-12 space-y-16">
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-rocket mr-3 text-blue-500"></i>Why This Was Built</h2>
+                    <div class="mt-4 grid md:grid-cols-2 gap-5">
+                        <div class="bg-red-50 border border-red-200 rounded-xl p-5">
+                            <p class="text-[12px] font-bold uppercase tracking-widest text-red-600 mb-3">The Problem</p>
+                            <ul class="space-y-2 text-sm text-red-700">
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>15+ active contractors managed reactively across texts, emails, and memory</span></li>
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>No single place to check credential status, contact info, or performance history</span></li>
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>License and insurance expiration tracked manually, with compliance gaps going unnoticed</span></li>
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>No standardized SOW, causing scope, risk, and accountability to vary by engagement</span></li>
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>Performance data lived in memory, meaning sourcing decisions relied on recency bias rather than documented history</span></li>
+                            </ul>
+                        </div>
+                        <div class="bg-blue-50 border border-blue-200 rounded-xl p-5">
+                            <p class="text-[12px] font-bold uppercase tracking-widest text-blue-600 mb-3">The System Built</p>
+                            <ul class="space-y-2 text-sm text-blue-700">
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>2 relational CRMs</strong>: Company and Contact records automatically linked from one form submission</span></li>
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>3 Power Automate flows</strong> covering intake, approval enforcement, and expiration reminders</span></li>
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>Excel scorecard workbook</strong> where job-by-job ratings accumulate into company performance history</span></li>
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>12-section SOW template</strong> governing scope, risk, and accountability for every engagement prior to mobilization</span></li>
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>Approval gate</strong> that blocks vendor assignment when credentials are expired</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 flex items-center"><i class="fas fa-table-cells-large mr-3 text-indigo-600"></i>2.0 System at a Glance</h2>
+                    <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+                        <div class="bg-blue-100 p-6 rounded-lg border border-blue-200"><h3 class="text-5xl font-extrabold text-blue-700">2</h3><p class="mt-2 font-semibold text-gray-800">Relational Microsoft Lists CRMs</p></div>
+                        <div class="bg-violet-100 p-6 rounded-lg border border-violet-200"><h3 class="text-5xl font-extrabold text-violet-700">3</h3><p class="mt-2 font-semibold text-gray-800">Power Automate Flows</p></div>
+                        <div class="bg-emerald-100 p-6 rounded-lg border border-emerald-200"><h3 class="text-5xl font-extrabold text-emerald-700">3</h3><p class="mt-2 font-semibold text-gray-800">Scorecard Workbook Tabs</p></div>
+                        <div class="bg-amber-100 p-6 rounded-lg border border-amber-200"><h3 class="text-4xl font-extrabold text-amber-700">12</h3><p class="mt-2 font-semibold text-gray-800">SOW Sections Governing Each Engagement</p></div>
+                    </div>
+                    <div class="mt-6 rounded-2xl border border-slate-200 bg-white p-6">
+                        <p class="text-sm text-slate-700 leading-relaxed"><strong>Connected workflow:</strong> form submission creates both CRM records, approval gates block unqualified vendors, SOWs govern every engagement, completed jobs are scored, and expiring credentials trigger automated reminders without duplicate sends.</p>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 flex items-center"><i class="fas fa-sitemap mr-3 text-indigo-600"></i>3.0 Clickable CRM Workflow</h2>
+                    <div class="vendor-map-shell">
+                        <p class="vendor-map-intro">Click any step to see how each part of the system connects.</p>
+
+                        <div class="vendor-map-grid" role="tablist" aria-label="Vendor system workflow map" style="display: flex; flex-direction: column; align-items: center; gap: 0; max-width: 26rem; margin: 0 auto;">
+
+                    <button type="button" class="vendor-map-node active" data-vendor-map-target="vendor-map-intake" aria-pressed="true" style="width: 100%;">
+                        <span class="vendor-map-step">Step 1</span>
+                        <strong>Form Intake</strong>
+                        <span class="vendor-map-sub">One form submission creates both CRM records automatically.</span>
+                    </button>
+
+                    <div style="display:flex; flex-direction:column; align-items:center; color: var(--color-text-secondary); font-size: .85rem; line-height: 1; padding: .35rem 0;">&#8595;</div>
+
+                    <button type="button" class="vendor-map-node" data-vendor-map-target="vendor-map-company" aria-pressed="false" style="width: 100%;">
+                        <span class="vendor-map-step">Step 2</span>
+                        <strong>Company CRM</strong>
+                        <span class="vendor-map-sub">Trade, credentials, payment terms, and approval status stored here.</span>
+                    </button>
+
+                    <div style="display:flex; flex-direction:column; align-items:center; color: var(--color-text-secondary); font-size: .85rem; line-height: 1; padding: .35rem 0;">&#8595;</div>
+
+                    <button type="button" class="vendor-map-node" data-vendor-map-target="vendor-map-contact" aria-pressed="false" style="width: 100%;">
+                        <span class="vendor-map-step">Step 3</span>
+                        <strong>Contact CRM</strong>
+                        <span class="vendor-map-sub">Primary contacts linked to the company record for all follow-up.</span>
+                    </button>
+
+                    <div style="display:flex; flex-direction:column; align-items:center; color: var(--color-text-secondary); font-size: .85rem; line-height: 1; padding: .35rem 0;">&#8595;</div>
+
+                    <button type="button" class="vendor-map-node" data-vendor-map-target="vendor-map-approval" aria-pressed="false" style="width: 100%;">
+                        <span class="vendor-map-step">Step 4</span>
+                        <strong>Approval Controls</strong>
+                        <span class="vendor-map-sub">Expired credentials automatically close the approval gate.</span>
+                    </button>
+
+                    <div style="display:flex; flex-direction:column; align-items:center; color: var(--color-text-secondary); font-size: .85rem; line-height: 1; padding: .35rem 0;">&#8595;</div>
+
+                    <button type="button" class="vendor-map-node" data-vendor-map-target="vendor-map-reminder" aria-pressed="false" style="width: 100%;">
+                        <span class="vendor-map-step">Step 5</span>
+                        <strong>Reminder Flow</strong>
+                        <span class="vendor-map-sub">Expiring credentials trigger a personalized email to the primary contact.</span>
+                    </button>
+
+                    <div style="display:flex; flex-direction:column; align-items:center; color: var(--color-text-secondary); font-size: .85rem; line-height: 1; padding: .35rem 0;">&#8595;</div>
+
+                    <button type="button" class="vendor-map-node" data-vendor-map-target="vendor-map-scorecard" aria-pressed="false" style="width: 100%;">
+                        <span class="vendor-map-step">Step 6</span>
+                        <strong>Vendor Scorecard</strong>
+                        <span class="vendor-map-sub">Completed jobs are scored and added to permanent performance history.</span>
+                    </button>
+
+                </div>
+
+                        <div class="vendor-map-panels">
+                            <article class="vendor-map-panel active" data-vendor-map-panel="vendor-map-intake">
+                                <div class="vendor-map-panel-head">
+                                    <p>Step 1</p>
+                                    <h4>Form Intake creates the records once instead of by hand</h4>
+                                    <p>A single Microsoft Form submission creates the company and contact records automatically so onboarding starts with cleaner data and less repetitive entry.</p>
+                                </div>
+                                <div class="vendor-map-gallery">
+                                    <img src="/Form_Data_Automation.png" alt="Form intake automation flow screenshot" class="case-study-image-compact" width="377" height="650" loading="lazy">
+                                </div>
+                            </article>
+
+                            <article class="vendor-map-panel" data-vendor-map-panel="vendor-map-company">
+                                <div class="vendor-map-panel-head">
+                                    <p>Step 2</p>
+                                    <h4>Company CRM holds the operating record</h4>
+                                    <p>This is where company type, trade, payment terms, credential dates, and the Approved to Work status are kept in one operating record.</p>
+                                </div>
+                                <div class="vendor-map-gallery">
+                                    <img src="/VC_CRM_Section_1.png" alt="Vendor company CRM screenshot" width="1322" height="381" loading="lazy">
+                                </div>
+                            </article>
+
+                            <article class="vendor-map-panel" data-vendor-map-panel="vendor-map-contact">
+                                <div class="vendor-map-panel-head">
+                                    <p>Step 3</p>
+                                    <h4>Contact CRM keeps the right person tied to the company</h4>
+                                    <p>The linked contact record stores the primary contact, role, phone, email, and address so reminder and follow-up workflows know who to reach.</p>
+                                </div>
+                                <div class="vendor-map-gallery">
+                                    <img src="/VC_Contact_CRM.png" alt="Vendor contact CRM screenshot" width="1492" height="440" loading="lazy">
+                                </div>
+                            </article>
+
+                            <article class="vendor-map-panel" data-vendor-map-panel="vendor-map-approval">
+                                <div class="vendor-map-panel-head">
+                                    <p>Step 4</p>
+                                    <h4>Approval Controls flip eligibility automatically</h4>
+                                    <p>If a required license or insurance document expires, the workflow updates the record and closes the Approved to Work gate without waiting for manual review.</p>
+                                </div>
+                                <div class="vendor-map-gallery">
+                                    <img src="/Expiration_Approval.png" alt="Approval enforcement automation screenshot" width="1217" height="772" loading="lazy">
+                                </div>
+                                <div class="vendor-map-gallery two-up">
+                                    <img src="/VC_CRM_Approved_yes.png" alt="Approved to Work set to Yes" width="1061" height="381" loading="lazy">
+                                    <img src="/VC_CRM_Approved_no.png" alt="Approved to Work set to No" width="1056" height="393" loading="lazy">
+                                </div>
+                            </article>
+
+                            <article class="vendor-map-panel" data-vendor-map-panel="vendor-map-reminder">
+                                <div class="vendor-map-panel-head">
+                                    <p>Step 5</p>
+                                    <h4>Reminder Flow sends the follow-up and blocks duplicates</h4>
+                                    <p>The reminder automation looks up the linked primary contact, sends the expiring-credential email, and writes reminder status back to the CRM so the same vendor is not emailed twice by mistake.</p>
+                                </div>
+                                <div class="vendor-map-gallery two-up">
+                                    <img src="/Automatic_Email_Expiring.png" alt="Automatic email reminder workflow screenshot" width="655" height="807" loading="lazy">
+                                    <img src="/VC_CRM_ReminderSent.png" alt="Reminder sent fields in CRM screenshot" width="1887" height="377" loading="lazy">
+                                </div>
+                            </article>
+
+                            <article class="vendor-map-panel" data-vendor-map-panel="vendor-map-scorecard">
+                                <div class="vendor-map-panel-head">
+                                    <p>Step 6</p>
+                                    <h4>Vendor Scorecard turns completed jobs into reusable history</h4>
+                                    <p>Each completed job is scored, logged, and rolled into company history so future sourcing decisions are based on documented performance instead of memory.</p>
+                                </div>
+                                <div class="vendor-map-gallery two-up">
+                                    <img src="/Vendor_Scorecard_Log.png" alt="Vendor scorecard log screenshot" width="1628" height="555" loading="lazy">
+                                    <img src="/Vendor_Scorecard_History.png" alt="Vendor scorecard history screenshot" width="1653" height="427" loading="lazy">
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-3xl font-bold text-gray-900 flex items-center"><i class="fas fa-sitemap mr-3 text-indigo-600"></i>4.0 How the System Works</h2>
+                    <div class="space-y-8 mt-6">
+                        <div class="flex items-start gap-5">
+                            <div class="flex flex-col items-center flex-shrink-0">
+                                <div class="w-14 h-14 rounded-full bg-blue-600 text-white flex items-center justify-center shadow-md"><i class="fas fa-file-alt text-xl"></i></div>
+                                <div class="w-0.5 h-10 bg-blue-200 mt-1"></div>
+                            </div>
+                            <div class="pb-8 pt-1">
+                                <p class="text-xs font-bold text-blue-600 uppercase tracking-widest">Step 1 &mdash; Intake</p>
+                                <h4 class="text-lg font-bold text-gray-900 mt-1">A single form submission creates both CRM records</h4>
+                                <p class="text-gray-600 mt-1 text-sm">The intake flow starts when a vendor submits a Microsoft Form. The flow receives the form data, writes the contact information into the Contact CRM, then writes the company information into the Company CRM. That means a new vendor enters the system fully onboarded from one submission rather than from manual back-and-forth entry.</p>
+                                <img src="/Form_Data_Automation.png" alt="Power Automate form intake flow" class="case-study-image-compact rounded-lg border border-gray-200 shadow-sm" width="377" height="650" loading="lazy">
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div class="flex flex-col items-center flex-shrink-0">
+                                <div class="w-14 h-14 rounded-full bg-indigo-600 text-white flex items-center justify-center shadow-md"><i class="fas fa-database text-xl"></i></div>
+                                <div class="w-0.5 h-10 bg-indigo-200 mt-1"></div>
+                            </div>
+                            <div class="pb-8 pt-1">
+                                <p class="text-xs font-bold text-indigo-600 uppercase tracking-widest">Step 2 &mdash; Record structure</p>
+                                <h4 class="text-lg font-bold text-gray-900 mt-1">Company data and contact data stay linked, not mixed</h4>
+                                <p class="text-gray-600 mt-1 text-sm">The Company CRM stores the operational company record: company type, trade, years in business, status, payment terms, lead time notes, license number, credential dates, trade discount, whether a license is required, and the reminder-sent fields. The Contact CRM stores the people tied to that company, including role and primary contact status, which is what allows the reminder flow to find the right person later.</p>
+                                <div class="mt-4 grid md:grid-cols-3 gap-3">
+                                    <img src="/VC_CRM_Section_1.png" alt="Vendor company CRM primary fields" class="rounded-lg border border-gray-200 shadow-sm w-full" width="1322" height="381" loading="lazy">
+                                    <img src="/VC_CRM_ReminderSent.png" alt="Vendor company CRM reminder fields" class="rounded-lg border border-gray-200 shadow-sm w-full" width="1887" height="377" loading="lazy">
+                                    <img src="/VC_Contact_CRM.png" alt="Vendor contact CRM" class="rounded-lg border border-gray-200 shadow-sm w-full" width="1492" height="440" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div class="flex flex-col items-center flex-shrink-0">
+                                <div class="w-14 h-14 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow-md"><i class="fas fa-file-signature text-xl"></i></div>
+                                <div class="w-0.5 h-10 bg-emerald-200 mt-1"></div>
+                            </div>
+                            <div class="pb-8 pt-1">
+                                <p class="text-xs font-bold text-emerald-600 uppercase tracking-widest">Step 3 &mdash; Pre-work controls</p>
+                                <h4 class="text-lg font-bold text-gray-900 mt-1">A standardized SOW governs every engagement before mobilization</h4>
+                                <p class="text-gray-600 mt-1 text-sm">Before work starts, each contractor job is covered by a branded 12-section Statement of Work covering project overview, scope, technical specifications, code compliance, permit responsibility, insurance and liability requirements, scheduling protocol, documentation requirements, change orders, closeout, warranty terms, and signatures. That keeps scope, risk, and accountability explicit before any field work begins.</p>
+                                <img src="/images/foundation-sow-page-1.webp" alt="Statement of Work screenshot" class="mt-4 rounded-lg border border-gray-200 shadow-sm w-full" width="1347" height="1743" loading="lazy">
+                                <div class="mt-4 hidden rounded-xl border border-dashed border-emerald-300 bg-emerald-50 p-4 text-sm text-emerald-900">Add the <strong>SOW_Latest_Residential_Project</strong> screenshot here once the image file is available.</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div class="flex flex-col items-center flex-shrink-0">
+                                <div class="w-14 h-14 rounded-full bg-violet-600 text-white flex items-center justify-center shadow-md"><i class="fas fa-star-half-alt text-xl"></i></div>
+                                <div class="w-0.5 h-10 bg-violet-200 mt-1"></div>
+                            </div>
+                            <div class="pb-8 pt-1">
+                                <p class="text-xs font-bold text-violet-600 uppercase tracking-widest">Step 4 &mdash; Post-job evaluation</p>
+                                <h4 class="text-lg font-bold text-gray-900 mt-1">Completed work is scored and summarized, not left to memory</h4>
+                                <p class="text-gray-600 mt-1 text-sm">After each completed job, the vendor is scored across Quality, Schedule, Communication, and Cost using the weighted formula <strong>(Quality &times; 0.40) + (Schedule &times; 0.30) + (Communication &times; 0.20) + (Cost &times; 0.10)</strong>. The history log captures each work instance, the summary tab rolls the data up by company, and the workbook guide documents the scoring logic so decisions are based on a preserved baseline instead of recency bias or one-off impressions.</p>
+                                <div class="mt-4 space-y-3">
+                                    <img src="/Vendor_Scorecard_Log.png" alt="Vendor history log" class="rounded-lg border border-gray-200 shadow-sm w-full" width="1628" height="555" loading="lazy">
+                                    <img src="/Vendor_Scorecard_History.png" alt="Vendor history summary" class="rounded-lg border border-gray-200 shadow-sm w-full" width="1653" height="427" loading="lazy">
+                                    <div class="grid md:grid-cols-3 gap-3">
+                                        <img src="/Vendor_Scorecard_HowThisWorks.png" alt="Vendor scorecard how this works overview" class="rounded-lg border border-gray-200 shadow-sm w-full" width="840" height="722" loading="lazy">
+                                        <img src="/Vendor_Scorecard_HowThisWorks_2.png" alt="Vendor scorecard weights and logic" class="rounded-lg border border-gray-200 shadow-sm w-full" width="842" height="737" loading="lazy">
+                                        <img src="/Vendor_Scorecard_HowThisWorks_3.png" alt="Vendor scorecard decision philosophy" class="rounded-lg border border-gray-200 shadow-sm w-full" width="842" height="377" loading="lazy">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div class="flex flex-col items-center flex-shrink-0">
+                                <div class="w-14 h-14 rounded-full bg-amber-500 text-white flex items-center justify-center shadow-md"><i class="fas fa-shield-alt text-xl"></i></div>
+                                <div class="w-0.5 h-10 bg-amber-200 mt-1"></div>
+                            </div>
+                            <div class="pb-8 pt-1">
+                                <p class="text-xs font-bold text-amber-600 uppercase tracking-widest">Step 5 &mdash; Automated enforcement</p>
+                                <h4 class="text-lg font-bold text-gray-900 mt-1">Expired credentials close the approval gate automatically</h4>
+                                <p class="text-gray-600 mt-1 text-sm">Whenever a CRM item is created or modified, the revocation flow checks whether a license is required, whether it has expired, and whether insurance is still current. If either credential fails, the flow moves <strong>Approved to Work</strong> from <strong>Yes</strong> to <strong>No</strong>. The gate closes itself, so compliance does not depend on someone remembering to check dates manually.</p>
+                                <img src="/Expiration_Approval.png" alt="Auto-revocation workflow" class="mt-4 rounded-lg border border-gray-200 shadow-sm w-full" width="1217" height="772" loading="lazy">
+                                <div class="mt-4 grid grid-cols-2 gap-3">
+                                    <div>
+                                        <img src="/VC_CRM_Approved_yes.png" alt="CRM Approved to Work Yes" class="rounded-lg border border-gray-200 shadow-sm w-full" width="1061" height="381" loading="lazy">
+                                        <p class="text-xs text-gray-400 mt-1 italic text-center">Current credentials &rarr; Approved to Work = Yes</p>
+                                    </div>
+                                    <div>
+                                        <img src="/VC_CRM_Approved_no.png" alt="CRM Approved to Work No" class="rounded-lg border border-gray-200 shadow-sm w-full" width="1056" height="393" loading="lazy">
+                                        <p class="text-xs text-gray-400 mt-1 italic text-center">Expired credential &rarr; Approved to Work = No</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-5">
+                            <div class="flex flex-col items-center flex-shrink-0">
+                                <div class="w-14 h-14 rounded-full bg-rose-600 text-white flex items-center justify-center shadow-md"><i class="fas fa-envelope-open-text text-xl"></i></div>
+                            </div>
+                            <div class="pt-1">
+                                <p class="text-xs font-bold text-rose-600 uppercase tracking-widest">Step 6 &mdash; Automated reminder</p>
+                                <h4 class="text-lg font-bold text-gray-900 mt-1">The primary contact gets the reminder, and duplicate sends are blocked</h4>
+                                <p class="text-gray-600 mt-1 text-sm">A separate flow checks whether a license or insurance credential is expiring within seven days. If so, it queries the Contact CRM, loops through the linked contacts, validates that the primary contact has a usable email address, sends a personalized reminder explaining that the license or insurance is expiring in your system, and asks for the updated policy or license number. It then marks the reminder field as sent so another email is not triggered if the record is edited again before the issue is resolved.</p>
+                                <div class="mt-4 grid md:grid-cols-2 gap-3">
+                                    <img src="/Automatic_Email_Expiring.png" alt="Expiration email reminder workflow" class="rounded-lg border border-gray-200 shadow-sm w-full" width="655" height="807" loading="lazy">
+                                    <img src="/VC_CRM_ReminderSent.png" alt="CRM reminder sent fields" class="rounded-lg border border-gray-200 shadow-sm w-full" width="1887" height="377" loading="lazy">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-briefcase mr-3 text-blue-500"></i>Skills Demonstrated</h2>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="inline-flex items-center gap-1.5 bg-blue-50 border border-blue-200 text-blue-800 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-user-check text-blue-400 text-[9px]"></i>Vendor Management Systems</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-list text-slate-400 text-[9px]"></i>Microsoft Lists (Relational CRM)</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-bolt text-slate-400 text-[9px]"></i>Power Automate</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-shield-alt text-slate-400 text-[9px]"></i>Compliance &amp; Credential Tracking</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-file-signature text-slate-400 text-[9px]"></i>SOW Development</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-star-half-alt text-slate-400 text-[9px]"></i>Performance Scorecard Design</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-database text-slate-400 text-[9px]"></i>Data Structure &amp; Workflow Design</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-layer-group text-slate-400 text-[9px]"></i>ITIL 4 Service Management Thinking</span>
+                    </div>
+                </section>
+            </div>
+        <nav class="case-next" aria-label="More case studies">
+            <a href="/#case-studies">All case studies</a>
+            <a href="/case-studies/renovation-budget-and-scope">Next: Residential Renovation: Budget and Scope <span aria-hidden="true">&#8594;</span></a>
+        </nav>
+    </div>
+</main>
+<footer class="py-7 border-t border-gray-100 bg-white">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <p class="text-gray-400 text-sm">&copy; 2026 Jonathan Rauckhorst. All Rights Reserved.</p>
+        <div class="flex items-center gap-5">
+            <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">Resume</a>
+            <a href="https://www.linkedin.com/in/jrauck/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">LinkedIn</a>
+            <a href="/#case-studies" class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">Case Studies</a>
+        </div>
+    </div>
+</footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>

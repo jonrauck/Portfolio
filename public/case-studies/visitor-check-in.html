@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Check-in System | Jonathan Rauckhorst</title>
+    <meta name="description" content="Replacing paper sign-in with a digital check-in system across three offices.">
+    <link rel="canonical" href="https://jrauckhorst.com/case-studies/visitor-check-in">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jonathan Rauckhorst">
+    <meta property="og:title" content="Visitor Check-in System | Jonathan Rauckhorst">
+    <meta property="og:description" content="Replacing paper sign-in with a digital check-in system across three offices.">
+    <meta property="og:url" content="https://jrauckhorst.com/case-studies/visitor-check-in">
+    <meta property="og:image" content="https://jrauckhorst.com/images/link-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jonathan Rauckhorst. I coordinate projects, vendors and operations.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain text site summary">
+    <link rel="alternate" type="text/markdown" href="/portfolio.md" title="Markdown portfolio summary">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" href="/images/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="manifest" href="/images/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/tailwind.css">
+</head>
+<body class="font-sans">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="bg-white/90 backdrop-blur-md sticky top-0 z-40 border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="/" class="font-display text-xl font-800 tracking-tight text-gray-900">Jonathan <span class="text-blue-600">Rauckhorst</span></a>
+        <nav class="hidden md:flex items-center gap-7">
+            <a href="/#projects" class="nav-link">Projects</a>
+            <a href="/#case-studies" class="nav-link">Case Studies</a>
+            <a href="/#experience" class="nav-link">Experience</a>
+            <a href="/#capabilities" class="nav-link">Tools</a>
+            <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="nav-link">Resume</a>
+            <a href="/#contact" class="warm-primary-btn text-white text-sm font-bold py-2 px-5 rounded-lg transition-colors">Contact</a>
+        </nav>
+        <button id="mobile-menu-button" type="button" class="md:hidden text-gray-700 p-1" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white border-t border-gray-100 space-y-1">
+        <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="block py-2.5 text-sm font-semibold text-gray-700">Resume</a>
+        <a href="/#projects" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Projects</a>
+        <a href="/#case-studies" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Case Studies</a>
+        <a href="/#experience" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Experience</a>
+        <a href="/#capabilities" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Tools</a>
+        <a href="/#contact" class="warm-primary-btn block mt-2 text-white font-bold py-2.5 px-5 rounded-lg text-center text-sm">Contact</a>
+    </div>
+</header>
+<main id="main" class="bg-slate-50">
+    <div class="bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 pt-8 pb-10">
+            <a href="/#case-studies" class="case-back"><span aria-hidden="true">&#8592;</span> All case studies</a>
+            <div class="case-page-head">
+            <div class="flex justify-between items-start">
+                <div>
+                    <span class="text-sm font-semibold text-pink-600">FACILITIES / SITE OPERATIONS</span>
+                    <h1 class="font-display text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mt-1">Streamlined Visitor Check-in System</h1>
+                </div>
+            </div>
+            
+            <div class="mt-5 grid md:grid-cols-3 gap-3">
+                <div class="rounded-lg bg-red-50 border border-red-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-red-600 mb-1">Problem</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">Manual paper check-in across 3 offices — 45+ hrs/wk wasted, NDA compliance at risk</p>
+                </div>
+                <div class="rounded-lg bg-blue-50 border border-blue-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-blue-600 mb-1">Method</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">Envoy VMS deployment — digital kiosk, NDA e-sign, automated host alerts, SOPs</p>
+                </div>
+                <div class="rounded-lg bg-green-50 border border-green-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-green-600 mb-1">Result</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">100% NDA compliance · 45+ hrs/wk reclaimed · 95% manual task reduction · ROI &lt;6 mo</p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="case-body max-w-6xl mx-auto px-6">
+        <div class="py-10 md:py-12 space-y-14">
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-exchange-alt mr-3 text-pink-500"></i>Before vs. After</h2>
+                    <div class="mt-5 grid md:grid-cols-2 gap-4">
+                        <div class="bg-red-50 border border-red-200 rounded-xl p-5">
+                            <p class="text-[12px] font-bold uppercase tracking-widest text-red-600 mb-3">Before — Manual Paper Process</p>
+                            <ul class="space-y-2 text-sm text-red-700">
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>45+ admin hours/week lost to manual sign-ins across 3 offices</span></li>
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>Paper NDA forms with no enforcement, no audit trail, and ongoing compliance risk</span></li>
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>Front desk manually searched directory and called hosts</span></li>
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>No consistent visitor log, creating security gaps across all three offices</span></li>
+                                <li class="flex gap-2"><i class="fas fa-times-circle mt-0.5 flex-shrink-0"></i><span>Poor first impression due to a slow, inconsistent guest experience</span></li>
+                            </ul>
+                        </div>
+                        <div class="bg-green-50 border border-green-200 rounded-xl p-5">
+                            <p class="text-[12px] font-bold uppercase tracking-widest text-green-600 mb-3">After — Envoy VMS Digital System</p>
+                            <ul class="space-y-2 text-sm text-green-700">
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span>Self-service kiosk check-in that freed the front desk from all manual intake tasks</span></li>
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span>Digital NDA signed and stored automatically, achieving 100% compliance</span></li>
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span>Automatic host notification the moment a guest completes check-in</span></li>
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span>Real-time searchable visitor log across all three offices</span></li>
+                                <li class="flex gap-2"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span>Badge printed automatically for a consistent, professional guest experience</span></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-tachometer-alt mr-3 text-pink-500"></i>Results</h2>
+                    <div class="mt-5 grid grid-cols-2 lg:grid-cols-4 gap-4 text-center">
+                        <div class="bg-green-100 p-5 rounded-xl border border-green-200">
+                            <div class="text-4xl font-extrabold text-green-700">45+</div>
+                            <div class="mt-1 text-sm font-semibold text-gray-800">Admin hrs saved weekly</div>
+                        </div>
+                        <div class="bg-green-100 p-5 rounded-xl border border-green-200">
+                            <div class="text-4xl font-extrabold text-green-700">100%</div>
+                            <div class="mt-1 text-sm font-semibold text-gray-800">NDA compliance</div>
+                        </div>
+                        <div class="bg-indigo-100 p-5 rounded-xl border border-indigo-200">
+                            <div class="text-4xl font-extrabold text-indigo-700">95%</div>
+                            <div class="mt-1 text-sm font-semibold text-gray-800">Manual task reduction</div>
+                        </div>
+                        <div class="bg-indigo-100 p-5 rounded-xl border border-indigo-200">
+                            <div class="text-4xl font-extrabold text-indigo-700">&lt;6mo</div>
+                            <div class="mt-1 text-sm font-semibold text-gray-800">Full ROI achieved</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-search mr-3 text-pink-500"></i>Problem Analysis — Lean Waste Framework</h2>
+                    <p class="mt-3 text-sm text-gray-600">The manual process showed all three forms of Lean waste. Identifying these precisely shaped what needed to be eliminated vs. what needed to be standardized.</p>
+                    <div class="mt-4 grid sm:grid-cols-3 gap-4">
+                        <div class="bg-white border border-red-200 rounded-xl p-4">
+                            <p class="text-[12px] font-bold uppercase tracking-widest text-red-600 mb-1">Muda — Waste</p>
+                            <p class="text-sm text-gray-700">45+ hrs/week of non-value-added manual sign-in, NDA printing, and directory lookups</p>
+                        </div>
+                        <div class="bg-white border border-orange-200 rounded-xl p-4">
+                            <p class="text-[12px] font-bold uppercase tracking-widest text-orange-600 mb-1">Mura — Inconsistency</p>
+                            <p class="text-sm text-gray-700">Each office ran its own process, making NDA signing inconsistent and visitor logs unreliable</p>
+                        </div>
+                        <div class="bg-white border border-yellow-200 rounded-xl p-4">
+                            <p class="text-[12px] font-bold uppercase tracking-widest text-yellow-700 mb-1">Muri — Overburden</p>
+                            <p class="text-sm text-gray-700">Front desk staff handling multiple manual steps simultaneously, creating an error-prone and slow workflow</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 bg-gray-50 p-5 rounded-xl border border-gray-200">
+                        <h4 class="text-sm font-bold text-gray-700 mb-3">Current State — High-Friction Manual Process</h4>
+                        <div class="flex flex-col md:flex-row gap-3 w-full text-xs">
+                            <div class="swimlane flex-1"><div class="swimlane-header bg-yellow-100 text-yellow-800">VISITOR</div><div class="space-y-2 p-2"><div class="task-box">1. Arrives</div><div class="task-box">5. Signs Logbook</div><div class="task-box">8. Signs Paper NDA</div></div></div>
+                            <div class="swimlane flex-1"><div class="swimlane-header bg-indigo-100 text-indigo-800">FRONT DESK</div><div class="space-y-2 p-2"><div class="task-box">2. Greets visitor</div><div class="task-box">3. Finds logbook</div><div class="task-box">4. Asks to sign in</div><div class="task-box">6. Finds NDA form</div><div class="task-box">7. Asks to sign</div><div class="task-box bg-red-100 border-red-300">9. Searches directory</div><div class="task-box bg-red-100 border-red-300">10. Calls host manually</div></div></div>
+                            <div class="swimlane flex-1"><div class="swimlane-header bg-purple-100 text-purple-800">HOST</div><div class="space-y-2 p-2 mt-28"><div class="task-box bg-red-100 border-red-300">11. Maybe notified</div><div class="task-box bg-green-100 border-green-300">12. Walks to greet</div></div></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-check-circle mr-3 text-green-500"></i>Solution — Digital Visitor Flow</h2>
+                    <div class="mt-5 rounded-xl border border-green-200 bg-white p-5">
+                        <p class="text-[12px] font-bold uppercase tracking-widest text-green-600 mb-3">Future State: Envoy Kiosk Flow</p>
+                        <div class="grid gap-2">
+                            <div class="flex items-center gap-3 rounded-lg border border-green-100 bg-green-50 p-3">
+                                <span class="w-6 h-6 rounded-full bg-green-700 text-white text-xs font-bold inline-flex items-center justify-center flex-shrink-0">1</span>
+                                <p class="text-sm text-gray-700">Guest arrives — sees check-in tablet at front desk</p>
+                            </div>
+                            <div class="flex items-center gap-3 rounded-lg border border-green-100 bg-green-50 p-3">
+                                <span class="w-6 h-6 rounded-full bg-green-700 text-white text-xs font-bold inline-flex items-center justify-center flex-shrink-0">2</span>
+                                <p class="text-sm text-gray-700">Enters name, company, and who they are visiting on the kiosk</p>
+                            </div>
+                            <div class="flex items-center gap-3 rounded-lg border border-green-100 bg-green-50 p-3">
+                                <span class="w-6 h-6 rounded-full bg-green-700 text-white text-xs font-bold inline-flex items-center justify-center flex-shrink-0">3</span>
+                                <p class="text-sm text-gray-700">NDA presented digitally and signed before entry, then stored automatically</p>
+                            </div>
+                            <div class="flex items-center gap-3 rounded-lg border border-green-100 bg-green-50 p-3">
+                                <span class="w-6 h-6 rounded-full bg-green-700 text-white text-xs font-bold inline-flex items-center justify-center flex-shrink-0">4</span>
+                                <p class="text-sm text-gray-700">Badge prints automatically at kiosk completion</p>
+                            </div>
+                            <div class="flex items-center gap-3 rounded-lg border border-green-100 bg-green-50 p-3">
+                                <span class="w-6 h-6 rounded-full bg-green-700 text-white text-xs font-bold inline-flex items-center justify-center flex-shrink-0">5</span>
+                                <p class="text-sm text-gray-700">Host notified instantly with no front desk intervention required</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 grid sm:grid-cols-3 gap-3 text-sm text-green-800">
+                            <div class="rounded-lg bg-green-50 border border-green-100 p-3 flex gap-2"><i class="fas fa-check mt-0.5 text-green-600 flex-shrink-0"></i><span>Digital NDA stored &amp; searchable</span></div>
+                            <div class="rounded-lg bg-green-50 border border-green-100 p-3 flex gap-2"><i class="fas fa-check mt-0.5 text-green-600 flex-shrink-0"></i><span>Real-time visitor log across all 3 offices</span></div>
+                            <div class="rounded-lg bg-green-50 border border-green-100 p-3 flex gap-2"><i class="fas fa-check mt-0.5 text-green-600 flex-shrink-0"></i><span>ROI achieved in under 6 months</span></div>
+                        </div>
+                    </div>
+                    <p class="mt-3 text-xs text-gray-500">Deployed across three corporate offices. Included hardware procurement, software configuration, staff SOPs, and ongoing admin procedures.</p>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-briefcase mr-3 text-pink-500"></i>Skills Demonstrated</h2>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="inline-flex items-center gap-1.5 bg-pink-50 border border-pink-200 text-pink-800 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-building text-pink-400 text-[9px]"></i>Facilities Operations</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-shield-alt text-slate-400 text-[9px]"></i>Physical Security &amp; Compliance</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-certificate text-slate-400 text-[9px]"></i>Lean Waste Reduction (Muda/Mura/Muri)</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-file-signature text-slate-400 text-[9px]"></i>SOP Development</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-bolt text-slate-400 text-[9px]"></i>Process Automation</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-laptop text-slate-400 text-[9px]"></i>SaaS Procurement &amp; Implementation</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-users text-slate-400 text-[9px]"></i>Cross-Office Rollout</span>
+                    </div>
+                </section>
+
+            </div>
+        <nav class="case-next" aria-label="More case studies">
+            <a href="/#case-studies">All case studies</a>
+            <a href="/case-studies/field-operations">Next: Field Operations Improvements <span aria-hidden="true">&#8594;</span></a>
+        </nav>
+    </div>
+</main>
+<footer class="py-7 border-t border-gray-100 bg-white">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <p class="text-gray-400 text-sm">&copy; 2026 Jonathan Rauckhorst. All Rights Reserved.</p>
+        <div class="flex items-center gap-5">
+            <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">Resume</a>
+            <a href="https://www.linkedin.com/in/jrauck/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">LinkedIn</a>
+            <a href="/#case-studies" class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">Case Studies</a>
+        </div>
+    </div>
+</footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Field Operations Improvements | Jonathan Rauckhorst</title>
+    <meta name="description" content="Cameras, connectivity and parts tracking that cut field downtime from parts shortages by 95%.">
+    <link rel="canonical" href="https://jrauckhorst.com/case-studies/field-operations">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Jonathan Rauckhorst">
+    <meta property="og:title" content="Field Operations Improvements | Jonathan Rauckhorst">
+    <meta property="og:description" content="Cameras, connectivity and parts tracking that cut field downtime from parts shortages by 95%.">
+    <meta property="og:url" content="https://jrauckhorst.com/case-studies/field-operations">
+    <meta property="og:image" content="https://jrauckhorst.com/images/link-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Jonathan Rauckhorst. I coordinate projects, vendors and operations.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Plain text site summary">
+    <link rel="alternate" type="text/markdown" href="/portfolio.md" title="Markdown portfolio summary">
+    <link rel="icon" href="/images/favicon.ico" sizes="any">
+    <link rel="icon" href="/images/favicon-32x32.png" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+    <link rel="manifest" href="/images/site.webmanifest">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/tailwind.css">
+</head>
+<body class="font-sans">
+<a href="#main" class="skip-link">Skip to content</a>
+<header class="bg-white/90 backdrop-blur-md sticky top-0 z-40 border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+        <a href="/" class="font-display text-xl font-800 tracking-tight text-gray-900">Jonathan <span class="text-blue-600">Rauckhorst</span></a>
+        <nav class="hidden md:flex items-center gap-7">
+            <a href="/#projects" class="nav-link">Projects</a>
+            <a href="/#case-studies" class="nav-link">Case Studies</a>
+            <a href="/#experience" class="nav-link">Experience</a>
+            <a href="/#capabilities" class="nav-link">Tools</a>
+            <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="nav-link">Resume</a>
+            <a href="/#contact" class="warm-primary-btn text-white text-sm font-bold py-2 px-5 rounded-lg transition-colors">Contact</a>
+        </nav>
+        <button id="mobile-menu-button" type="button" class="md:hidden text-gray-700 p-1" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+    </div>
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white border-t border-gray-100 space-y-1">
+        <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="block py-2.5 text-sm font-semibold text-gray-700">Resume</a>
+        <a href="/#projects" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Projects</a>
+        <a href="/#case-studies" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Case Studies</a>
+        <a href="/#experience" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Experience</a>
+        <a href="/#capabilities" class="block py-2.5 text-sm font-medium text-gray-600 hover:text-blue-600">Tools</a>
+        <a href="/#contact" class="warm-primary-btn block mt-2 text-white font-bold py-2.5 px-5 rounded-lg text-center text-sm">Contact</a>
+    </div>
+</header>
+<main id="main" class="bg-slate-50">
+    <div class="bg-white border-b border-slate-200">
+        <div class="max-w-6xl mx-auto px-6 pt-8 pb-10">
+            <a href="/#case-studies" class="case-back"><span aria-hidden="true">&#8592;</span> All case studies</a>
+            <div class="case-page-head">
+            <div class="flex justify-between items-start">
+                <div>
+                    <span class="text-sm font-semibold text-teal-600">FIELD OPS / TECHNOLOGY OPERATIONS</span>
+                    <h1 class="font-display text-3xl md:text-4xl font-extrabold tracking-tight text-gray-900 mt-1">Field Ops &amp; R&amp;D Efficiency Overhaul</h1>
+                </div>
+            </div>
+            
+            <div class="mt-5 grid md:grid-cols-3 gap-3">
+                <div class="rounded-lg bg-red-50 border border-red-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-red-600 mb-1">Problem</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">4 recurring field failures: limited test visibility, no remote observation, weak connectivity, untracked consumables</p>
+                </div>
+                <div class="rounded-lg bg-blue-50 border border-blue-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-blue-600 mb-1">Method</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">UniFi cameras, Cradlepoint mobile network, eMaint CMMS — each solving a root-cause downtime driver</p>
+                </div>
+                <div class="rounded-lg bg-green-50 border border-green-200 p-3">
+                    <p class="text-[12px] font-bold uppercase tracking-widest text-green-600 mb-1">Result</p>
+                    <p class="text-sm text-gray-700 font-medium leading-snug">95% less field parts downtime · 75% faster site troubleshooting · 0 safety incidents reported</p>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <div class="case-body max-w-6xl mx-auto px-6">
+        <div class="py-10 md:py-12 space-y-14">
+
+                <section>
+                    <p class="text-[12px] font-bold uppercase tracking-[.18em] text-teal-500 mb-3">Systems Deployed</p>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="inline-flex items-center gap-2 bg-white border border-teal-200 text-teal-800 text-xs font-semibold px-3 py-2 rounded-full"><i class="fas fa-video text-teal-500 text-[10px]"></i>UniFi Camera System</span>
+                        <span class="inline-flex items-center gap-2 bg-white border border-teal-200 text-teal-800 text-xs font-semibold px-3 py-2 rounded-full"><i class="fas fa-wifi text-teal-500 text-[10px]"></i>Cradlepoint Mobile Network</span>
+                        <span class="inline-flex items-center gap-2 bg-white border border-teal-200 text-teal-800 text-xs font-semibold px-3 py-2 rounded-full"><i class="fas fa-boxes text-teal-500 text-[10px]"></i>eMaint CMMS</span>
+                        <span class="inline-flex items-center gap-2 bg-white border border-teal-200 text-teal-800 text-xs font-semibold px-3 py-2 rounded-full"><i class="fas fa-broadcast-tower text-teal-500 text-[10px]"></i>Multi-SIM Antenna System</span>
+                        <span class="inline-flex items-center gap-2 bg-white border border-teal-200 text-teal-800 text-xs font-semibold px-3 py-2 rounded-full"><i class="fas fa-barcode text-teal-500 text-[10px]"></i>Parts Scanner + Bin System</span>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-gauge-high mr-3 text-teal-500"></i>Results</h2>
+                    <div class="mt-5 grid sm:grid-cols-3 gap-5 text-center">
+                        <div class="bg-emerald-100 p-5 rounded-xl border border-emerald-200">
+                            <div class="text-4xl font-extrabold text-emerald-700">95%</div>
+                            <div class="mt-1 text-sm font-semibold text-gray-800">Less field team downtime from parts shortages</div>
+                        </div>
+                        <div class="bg-cyan-100 p-5 rounded-xl border border-cyan-200">
+                            <div class="text-4xl font-extrabold text-cyan-700">75%</div>
+                            <div class="mt-1 text-sm font-semibold text-gray-800">Faster remote site troubleshooting</div>
+                        </div>
+                        <div class="bg-slate-100 p-5 rounded-xl border border-slate-200">
+                            <div class="text-4xl font-extrabold text-slate-700">0</div>
+                            <div class="mt-1 text-sm font-semibold text-gray-800">Safety incidents after monitoring was added</div>
+                        </div>
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-sitemap mr-3 text-teal-500"></i>Four Problems — Root Cause &rarr; Fix &rarr; Outcome</h2>
+                    <p class="mt-2 text-sm text-gray-500">Each issue was treated as a distinct root-cause problem, not a one-off technical fix.</p>
+                    <div class="mt-5 grid md:grid-cols-2 gap-5">
+
+                        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
+                            <img src="/images/field-ops/UnifiCamera.webp" alt="UniFi camera at test site" class="w-full object-cover" style="max-height:160px;" width="901" height="2000" loading="lazy">
+                            <div class="p-5">
+                                <p class="text-[12px] font-bold uppercase tracking-widest text-teal-600 mb-1">Problem 1 — Test Visibility</p>
+                                <h3 class="font-bold text-gray-900 text-sm">Workers had a dangerously limited view during active testing</h3>
+                                <div class="mt-3 space-y-2 text-xs">
+                                    <div class="flex gap-2 text-red-700"><i class="fas fa-exclamation-triangle mt-0.5 flex-shrink-0"></i><span><strong>Root cause:</strong> No external cameras, requiring workers inside the connex box to stop tests for visual checks</span></div>
+                                    <div class="flex gap-2 text-blue-700"><i class="fas fa-wrench mt-0.5 flex-shrink-0"></i><span><strong>Fix:</strong> Deployed UniFi camera system with pole-mounted views across the test area</span></div>
+                                    <div class="flex gap-2 text-green-700"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>Outcome:</strong> Tests no longer needed to stop for visual checks — safety and continuity improved</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl border border-slate-200 p-5 shadow-sm">
+                            <p class="text-[12px] font-bold uppercase tracking-widest text-teal-600 mb-1">Problem 2 — Remote Observation</p>
+                            <h3 class="font-bold text-gray-900 text-sm">Leadership and remote team members had no live view of testing</h3>
+                            <div class="mt-3 space-y-2 text-xs">
+                                <div class="flex gap-2 text-red-700"><i class="fas fa-exclamation-triangle mt-0.5 flex-shrink-0"></i><span><strong>Root cause:</strong> Only one connex box, limiting real-time visibility for leadership and remote team members</span></div>
+                                <div class="flex gap-2 text-blue-700"><i class="fas fa-wrench mt-0.5 flex-shrink-0"></i><span><strong>Fix:</strong> Connected the connex computer system to the camera network so remote observers could watch live</span></div>
+                                <div class="flex gap-2 text-green-700"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>Outcome:</strong> Leadership had live visibility without crowding the connex box or waiting for post-test updates</span></div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
+                            <img src="/images/field-ops/cradlepoint.webp" alt="Cradlepoint mobile router" class="w-full object-cover" style="max-height:160px;" width="1562" height="1041" loading="lazy">
+                            <div class="p-5">
+                                <p class="text-[12px] font-bold uppercase tracking-widest text-teal-600 mb-1">Problem 3 — Remote Connectivity</p>
+                                <h3 class="font-bold text-gray-900 text-sm">Field crews drove to hotels to upload data when cell service failed</h3>
+                                <div class="mt-3 space-y-2 text-xs">
+                                    <div class="flex gap-2 text-red-700"><i class="fas fa-exclamation-triangle mt-0.5 flex-shrink-0"></i><span><strong>Root cause:</strong> No failover connectivity in remote areas, with a single weak carrier causing complete upload failures</span></div>
+                                    <div class="flex gap-2 text-blue-700"><i class="fas fa-wrench mt-0.5 flex-shrink-0"></i><span><strong>Fix:</strong> Built a multi-SIM Cradlepoint mobile network with a large antenna on the trailer, providing carrier failover and extended signal range</span></div>
+                                    <div class="flex gap-2 text-green-700"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>Outcome:</strong> Field teams uploaded data on-site, eliminating the need to drive to hotels for connectivity</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden shadow-sm">
+                            <img src="/images/field-ops/emaint.webp" alt="eMaint CMMS interface" class="w-full object-cover" style="max-height:160px;" width="725" height="400" loading="lazy">
+                            <div class="p-5">
+                                <p class="text-[12px] font-bold uppercase tracking-widest text-teal-600 mb-1">Problem 4 — Consumable Parts</p>
+                                <h3 class="font-bold text-gray-900 text-sm">Untracked O-rings and consumables caused avoidable R&amp;D downtime</h3>
+                                <div class="mt-3 space-y-2 text-xs">
+                                    <div class="flex gap-2 text-red-700"><i class="fas fa-exclamation-triangle mt-0.5 flex-shrink-0"></i><span><strong>Root cause:</strong> No structured inventory system, causing parts to run out without warning and halting work until restocked</span></div>
+                                    <div class="flex gap-2 text-blue-700"><i class="fas fa-wrench mt-0.5 flex-shrink-0"></i><span><strong>Fix:</strong> Activated eMaint CMMS (already paid for, unused), set up bins and scanner for check-in/check-out tracking</span></div>
+                                    <div class="flex gap-2 text-green-700"><i class="fas fa-check-circle mt-0.5 flex-shrink-0"></i><span><strong>Outcome:</strong> 95% reduction in downtime from parts shortages, with reorder triggers preventing stockouts before they occur</span></div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </section>
+
+                <section>
+                    <h2 class="text-2xl font-bold text-gray-900 flex items-center"><i class="fas fa-briefcase mr-3 text-teal-500"></i>Skills Demonstrated</h2>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span class="inline-flex items-center gap-1.5 bg-teal-50 border border-teal-200 text-teal-800 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-map-marked-alt text-teal-400 text-[9px]"></i>Field Operations</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-boxes text-slate-400 text-[9px]"></i>Inventory &amp; Asset Management</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-wifi text-slate-400 text-[9px]"></i>Network Infrastructure</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-video text-slate-400 text-[9px]"></i>Remote Monitoring Systems</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-bullseye text-slate-400 text-[9px]"></i>Root Cause Problem Solving</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-chart-line text-slate-400 text-[9px]"></i>Downtime Reduction</span>
+                        <span class="inline-flex items-center gap-1.5 bg-slate-100 border border-slate-200 text-slate-700 text-xs font-semibold px-3 py-1.5 rounded-full"><i class="fas fa-shield-alt text-slate-400 text-[9px]"></i>Safety &amp; Operational Visibility</span>
+                    </div>
+                </section>
+
+            </div>
+        <nav class="case-next" aria-label="More case studies">
+            <a href="/#case-studies">All case studies</a>
+            <a href="/case-studies/vendor-management-system">Next: Vendor and Contractor Management System <span aria-hidden="true">&#8594;</span></a>
+        </nav>
+    </div>
+</main>
+<footer class="py-7 border-t border-gray-100 bg-white">
+    <div class="max-w-6xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-3">
+        <p class="text-gray-400 text-sm">&copy; 2026 Jonathan Rauckhorst. All Rights Reserved.</p>
+        <div class="flex items-center gap-5">
+            <a href="/files/Jonathan_Rauckhorst_Resume.pdf" download class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">Resume</a>
+            <a href="https://www.linkedin.com/in/jrauck/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">LinkedIn</a>
+            <a href="/#case-studies" class="text-gray-400 hover:text-blue-600 text-sm font-medium transition-colors">Case Studies</a>
+        </div>
+    </div>
+</footer>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
