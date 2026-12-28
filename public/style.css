@@ -2222,21 +2222,11 @@
 
 
         /* Main page: project management */
-        .pm-status { display: inline-block; font-size: .75rem; font-weight: 700; color: #92400e; background: #fef3c7; border-radius: 999px; padding: .2rem .7rem; }
-        .pm-feature { background: #fff; border: 1px solid #dce6f3; border-radius: 1.25rem; }
-        .pm-feature { display: grid; gap: 1.75rem; margin-top: 2.25rem; padding: clamp(1.25rem, 3vw, 2.25rem); transition: border-color .18s ease, box-shadow .18s ease; }
-        .pm-feature:hover { border-color: #94a3b8; box-shadow: 0 10px 24px rgba(15, 23, 42, .07); }
-        .pm-feature h3 { font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; color: #0f172a; margin-top: .75rem; }
-        .pm-feature h3 { font-size: 1.5rem; line-height: 1.25; }
-        .pm-lead { margin-top: .75rem; margin-bottom: 1.25rem; line-height: 1.65; color: #475569; }
-        .pm-steps { display: grid; gap: .8rem; align-content: center; }
-        .pm-steps div { display: grid; grid-template-columns: 4rem 1fr; gap: .75rem; }
-        .pm-steps dt { font-weight: 700; color: var(--accent-warm-dark); }
-        .pm-steps dd { font-size: .9375rem; line-height: 1.5; color: #334155; }
         .pm-intro { margin-top: 1.25rem; max-width: 44rem; line-height: 1.65; color: #475569; }
         .pm-figure { margin-top: 1.5rem; min-width: 0; }
         .pm-scroll { overflow-x: auto; background: #fff; border: 1px solid #d9e3f1; border-radius: .75rem; }
         .pm-scroll img { display: block; width: 100%; min-width: 46rem; max-width: none; height: auto; }
+        .pm-figure figcaption a { font-weight: 700; color: var(--accent-warm-dark); }
         .pm-figure figcaption { margin-top: .6rem; font-size: .8125rem; color: #64748b; }
         .pm-note { margin-top: 1.25rem; font-size: .8125rem; color: #64748b; }
 
@@ -2257,7 +2247,6 @@
 
         @media (min-width: 768px) {
             .pm-scroll img { min-width: 0; }
-            .pm-feature { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; }
             .case-flow { grid-template-columns: repeat(4, minmax(0, 1fr)); }
         }
 
